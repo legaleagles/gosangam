@@ -1,88 +1,27 @@
-═══════════════════════════════════════════════════════════════
-  SANGAM ELECTRICALS — PHOTO UPLOAD GUIDE
-═══════════════════════════════════════════════════════════════
+SANGAM ELECTRICALS: HOW TO ADD PHOTOS
 
-📂 Upload your photos to these 6 folders. Name them 1.jpg, 2.jpg etc.
+1. Open github.com/legaleagles/gosangam and log in.
+2. Open the "images" folder, then the right folder:
 
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/luxury/                                              ║
-║  ────────────────                                             ║
-║  → Bulgari boutique fit-out photos                            ║
-║  → Premium jewellery showrooms                                ║
-║  → High-end retail with luxury finishes                       ║
-║                                                                ║
-║  Example files: 1.jpg, 2.jpg, 3.jpg                           ║
-╚═══════════════════════════════════════════════════════════════╝
+   luxury     luxury boutiques
+   watches    watch showrooms
+   beauty     Nykaa and beauty stores
+   fnb        Subway and restaurants
+   fashion    Rado showrooms
+   mattress   The Sleep Company
 
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/watches/                                             ║
-║  ─────────────────                                            ║
-║  → Tissot showcase photos                                     ║
-║  → Seiko / Ethos watch boutique work                          ║
-║  → Display lighting, illuminated showcases                    ║
-║                                                                ║
-║  Example files: 1.jpg, 2.jpg, 3.jpg                           ║
-╚═══════════════════════════════════════════════════════════════╝
+3. Look at the last number in the folder. If it is 5.jpg, name your
+   new photos 6.jpg, 7.jpg and so on.
+4. Tap "Add file", then "Upload files", choose the photos, then
+   "Commit changes".
+5. Wait a minute or two and refresh gosangam.net. The photos appear
+   by themselves.
 
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/beauty/                                              ║
-║  ────────────────                                             ║
-║  → Nykaa store fit-out photos                                 ║
-║  → Beauty / cosmetics retail                                  ║
-║  → Track lighting, brand walls, fire-exit signage             ║
-║                                                                ║
-║  Example files: 1.jpg, 2.jpg                                  ║
-╚═══════════════════════════════════════════════════════════════╝
+GOOD TO KNOW
 
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/fnb/                                                 ║
-║  ─────────────                                                ║
-║  → Subway outlet photos                                       ║
-║  → Quick-service restaurants (QSR)                            ║
-║  → F&B kitchen + dining area electrical work                  ║
-║                                                                ║
-║  Example files: 1.jpg, 2.jpg                                  ║
-╚═══════════════════════════════════════════════════════════════╝
-
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/fashion/                                             ║
-║  ─────────────────                                            ║
-║  → Fossil showroom photos                                     ║
-║  → Apparel / accessory retail                                 ║
-║  → Branded ceiling work, accent lighting                      ║
-║                                                                ║
-║  Example files: 1.jpg                                         ║
-╚═══════════════════════════════════════════════════════════════╝
-
-╔═══════════════════════════════════════════════════════════════╗
-║  /images/mattress/                                            ║
-║  ──────────────────                                           ║
-║  → The Sleep Company showroom photos                          ║
-║  → Mattress / D2C bedroom retail                              ║
-║  → Storefront signage, interior lighting                      ║
-║                                                                ║
-║  Example files: 1.jpg                                         ║
-╚═══════════════════════════════════════════════════════════════╝
-
-═══════════════════════════════════════════════════════════════
-  📌 RULES
-═══════════════════════════════════════════════════════════════
-
-✓ Name photos in order: 1.jpg, 2.jpg, 3.jpg ...
-✓ NO GAPS — if you skip 3 and have only 1, 2, 4 — it stops at 2
-✓ Up to 10 photos per folder
-✓ Formats allowed: .jpg .jpeg .png .webp
-✓ Recommended size: 1200 × 800 pixels
-✓ Keep file size under 500 KB each (use tinypng.com to compress)
-
-═══════════════════════════════════════════════════════════════
-  ⚡ WHAT HAPPENS AUTOMATICALLY
-═══════════════════════════════════════════════════════════════
-
-→ 1 photo  = single image with circuit overlay
-→ 2+ photos = slideshow auto-cycles every 4 seconds
-→ Empty folder = stylized circuit diagram (still looks intentional)
-
-No HTML edits ever needed. Just upload & refresh.
-
-═══════════════════════════════════════════════════════════════
+- Do not skip a number. After a gap, later photos do not show.
+- 1.jpg is the photo that lights up when someone presses that switch
+  at the top of the site. Put your best photo there.
+- Up to 20 photos per folder. Keep each one under 500 KB.
+- Use real site photos only. No downloaded pictures, no photos of a
+  screen, and check that no finger is covering the lens.

@@ -2,2162 +2,389 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>SANGAM ⚡ Electrical Contractors / Engineered for Brands</title>
-<meta name="description" content="High-voltage electrical contractors for India's most demanding brands. Wiring Nykaa, Rado, Subway, Bulgari, Ethos & The Sleep Company since 2014.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sangam Electricals | Electrical and fit-out contractors, Hyderabad</title>
+<meta name="description" content="Electrical, HVAC and fit-out contractors for retail and commercial projects. Based in Hyderabad, working across South India and Maharashtra since 2014. Call 9000364477.">
+<link rel="canonical" href="https://gosangam.net/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gosangam.net/">
+<meta property="og:title" content="Sangam Electricals: we wire the brands you love">
+<meta property="og:description" content="Electrical, HVAC and fit-out contractors for retail and commercial projects, since 2014.">
+<meta property="og:image" content="https://gosangam.net/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C46A8">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Electrician","name":"Sangam Electricals","alternateName":"GoSangam","url":"https://gosangam.net/","image":"https://gosangam.net/images/share.jpg","telephone":"+919000364477","email":"sangamelectricals2022@gmail.com","foundingDate":"2014","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"areaServed":["Telangana","Andhra Pradesh","Karnataka","Tamil Nadu","Kerala","Maharashtra"]}
+</script>
 <style>
-:root {
-  --void: #050505;
-  --ink: #0a0a0a;
-  --char: #141414;
-  --steel: #1f1f1f;
-  --wire: #2a2a2a;
-  --bone: #e8e4dc;
-  --paper: #f5f1e8;
-  --volt: #FFE800;        /* electric yellow - signature */
-  --plasma: #FF5C00;      /* hot orange */
-  --neon: #00FF85;        /* live circuit green */
-  --copper: #d97706;
-  --mute: #6b6b6b;
-  --line: rgba(255,255,255,0.08);
-  --line-strong: rgba(255,255,255,0.18);
+@font-face{font-family:"Anek Latin";src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+/* Wall blue + switch-plate white. Red, yellow and blue are the three supply phases. */
+:root{--wall:#1C46A8;--deep:#0E2763;--plate:#F6F8FB;--line:#D5DDE8;--ink:#101D3A;--soft:#4A5875;--r:#D2332D;--y:#FFC42E;--b:#1C46A8;--call:#FFC42E;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:700;font-stretch:88%;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,64px)}
+h3{font-size:24px;font-weight:650;line-height:1.15}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.light :focus-visible{outline-color:var(--wall)}
+section{padding:clamp(64px,9vw,120px) var(--pad)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{max-width:56ch;margin-top:16px;color:var(--soft);font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 26px 0;border-radius:6px;font-weight:650;font-size:18px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.main{background:var(--call);color:var(--ink)}
+.btn.line{border-color:currentColor;background:none}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--wall);color:#fff;padding:0 var(--pad)}
+.bar .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font-size:21px;font-weight:700;font-stretch:92%;white-space:nowrap}
+.brand svg{width:26px;height:32px;flex:none}
+.brand span,.bar .nav,.bar .tel{padding-top:4px}
+.bar .nav{text-decoration:none;font-size:17px}
+.bar .nav:hover{text-decoration:underline;text-underline-offset:5px}
+.bar .tel{font-weight:650;font-size:18px;text-decoration:none;white-space:nowrap}
+@media(max-width:820px){.bar .nav{display:none}}
+
+/* hero */
+.hero{background:var(--wall);color:#fff;padding:clamp(20px,4vw,56px) var(--pad) clamp(48px,6vw,88px)}
+.hero .wrap{display:grid;gap:28px clamp(32px,5vw,72px);grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"say room" "plate room";grid-template-rows:auto 1fr}
+.say{grid-area:say}
+h1{font-size:clamp(50px,6.7vw,96px);line-height:.92}
+.say p{margin-top:20px;font-size:20px;line-height:1.45;max-width:36ch;text-wrap:pretty}
+.room{grid-area:room;position:relative;margin:0;border-radius:4px;overflow:hidden;background:#070E20;min-height:clamp(420px,46vw,640px)}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.room img.on{opacity:1}
+.room img.on.flick{animation:flick .55s linear}
+.room.off img.on{opacity:.13;filter:saturate(.3)}
+@keyframes flick{0%{opacity:.13}18%{opacity:.75}30%{opacity:.2}62%{opacity:.3}100%{opacity:1}}
+.room figcaption{position:absolute;left:0;bottom:0;background:var(--wall);padding:12px 18px 0 0;font-size:18px;font-weight:600;border-top-right-radius:4px}
+.room figcaption a{text-underline-offset:4px}
+.panel{grid-area:plate;align-self:end}
+.panel p{margin-bottom:12px;font-size:17px}
+.plate{background:linear-gradient(#fff,#E9EEF5);color:var(--ink);border-radius:12px;padding:14px;box-shadow:0 1px 0 #fff inset,0 14px 24px -8px rgba(5,15,45,.55),0 2px 4px rgba(5,15,45,.4)}
+.plate ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.plate li{text-align:center;font-size:15px;font-weight:550}
+.plate li span{display:block;padding-top:8px;line-height:1.2}
+.rocker{display:block;position:relative;width:100%;height:92px;padding:3px;border:0;border-radius:4px;background:#A9B5C6;cursor:pointer;touch-action:manipulation}
+.rocker:focus-visible{outline-color:var(--wall)}
+.rocker i{display:block;height:100%;border-radius:2px;background:linear-gradient(#DDE4ED 0,#F3F6FA 48%,#fff 52%,#fff 88%,#C3CDDB 100%);box-shadow:0 3px 3px rgba(16,29,58,.28)}
+.rocker::after{content:"";position:absolute;left:50%;top:16px;width:14px;height:6px;margin-left:-7px;border-radius:3px;background:#B9C2CF}
+.rocker[aria-pressed=true] i{background:linear-gradient(#C3CDDB 0,#fff 12%,#fff 48%,#EEF2F7 52%,#D3DBE6 100%);box-shadow:0 -1px 2px rgba(16,29,58,.25)}
+.rocker[aria-pressed=true]::after{background:#F0322B;box-shadow:0 0 8px 1px rgba(240,50,43,.65)}
+@media(max-width:820px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"say" "room" "plate";grid-template-rows:none;gap:22px}
+ .say p{margin-top:12px;font-size:18px}
+ .room{min-height:0;aspect-ratio:5/4;margin:0 calc(var(--pad)*-1);border-radius:0}
+ .room figcaption{padding-left:var(--pad)}
+ .plate{padding:12px 10px}.plate li{font-size:14px}.rocker{height:76px}.rocker::after{top:13px}
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  background: var(--void);
-  color: var(--bone);
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-  font-feature-settings: "ss01", "ss02";
+/* brands */
+.brands{background:var(--deep);color:#fff;padding-block:clamp(48px,6vw,84px)}
+.brands p{font-size:18px;opacity:.85}
+.brands ul{display:flex;flex-wrap:wrap;gap:2px clamp(22px,3.4vw,52px);margin-top:12px;font-size:clamp(32px,5vw,62px);font-weight:600;font-stretch:82%;line-height:1.16}
+
+/* trades: laid out like the circuit chart on a distribution board */
+.board{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.phase{border-top:10px solid var(--c)}
+.phase h3{padding:18px 0 10px;font-size:26px}
+.phase li{padding:14px 0 12px;border-top:1px solid var(--line)}
+.phase b{display:block;font-weight:600;font-size:19px;line-height:1.25}
+.phase li span{color:var(--soft)}
+@media(max-width:820px){.board{grid-template-columns:minmax(0,1fr);gap:36px;margin-top:32px}}
+
+/* work */
+.work{background:var(--plate);padding-inline:0}
+.work>.wrap{padding:0 var(--pad);max-width:calc(1240px + var(--pad)*2)}
+.job{margin-top:52px}
+.job header{max-width:calc(1240px + var(--pad)*2);margin:0 auto 16px;padding:0 var(--pad)}
+.job header p{color:var(--soft)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:max(var(--pad),calc((100vw - 1240px)/2));padding:4px max(var(--pad),calc((100vw - 1240px)/2)) 14px;scrollbar-width:thin;scrollbar-color:#A9B5C6 transparent}
+.ph{flex:none;height:clamp(250px,31vw,380px);padding:0;border:0;background:var(--line);scroll-snap-align:start;cursor:zoom-in;border-radius:3px;overflow:hidden}
+.ph img{display:block;height:100%;width:auto;max-width:86vw;object-fit:cover}
+
+/* method */
+.steps{margin-top:44px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{position:relative;padding:36px 28px 0 0;border-top:4px solid var(--ink)}
+.steps li::before{content:"";position:absolute;top:-13px;left:0;width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--ink)}
+.steps li:last-child::before{background:var(--y)}
+.steps p{margin-top:8px;color:var(--soft)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr);margin-left:10px}.steps li{border-top:0;border-left:4px solid var(--ink);padding:0 0 32px 28px}.steps li::before{top:0;left:-13px}.steps li:last-child{border-color:transparent;padding-bottom:0}}
+
+/* places */
+.places{background:var(--y);padding-block:clamp(56px,7vw,96px)}
+.places .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 72px}
+.places .lead{color:var(--ink)}
+.places dl{margin:0;border-top:2px solid var(--ink)}
+.places dl div{display:flex;justify-content:space-between;gap:20px;padding:13px 0 9px;border-bottom:1px solid rgba(16,29,58,.35);font-size:19px}
+.places dt{font-weight:650}.places dd{margin:0;text-align:right}
+@media(max-width:820px){.places .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* brief */
+.brief{background:var(--wall);color:#fff}
+.brief .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 72px}
+.brief .lead{color:#fff}
+.direct{margin-top:32px;font-size:19px}
+.direct a{display:block;width:fit-content;text-underline-offset:5px;padding:6px 0;overflow-wrap:anywhere}
+.direct .big{font-size:clamp(38px,4.6vw,56px);font-weight:700;font-stretch:88%;line-height:1.1;text-decoration:none}
+form{background:#fff;color:var(--ink);border-radius:8px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+form :focus-visible{outline-color:var(--wall)}
+label{display:block;font-weight:600;font-size:16px}
+label small{font-weight:400;font-size:15px;color:var(--soft)}
+input,select,textarea{display:block;width:100%;margin-top:4px;min-height:50px;padding:12px 12px 8px;font:inherit;font-weight:400;font-size:17px;color:var(--ink);background:#fff;border:1.5px solid #8291AB;border-radius:4px}
+textarea{min-height:110px;resize:vertical}
+.full{grid-column:1/-1}
+.send{display:flex;flex-wrap:wrap;gap:12px}.send .btn{flex:1 1 210px}
+.send .main{background:#14703F;color:#fff}
+@media(max-width:820px){.brief .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--deep);color:#fff;padding:36px var(--pad);font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+
+/* call bar on phones */
+.dock{display:none}
+@media(max-width:820px){
+ .dock{position:fixed;z-index:30;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;padding-bottom:env(safe-area-inset-bottom);background:var(--ink)}
+ .dock a{display:flex;align-items:center;justify-content:center;min-height:56px;padding-top:3px;font-weight:650;font-size:18px;text-decoration:none}
+ .dock a:first-child{background:var(--y);color:var(--ink)}.dock a:last-child{background:#14703F;color:#fff}
+ footer{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 }
 
-::selection { background: var(--volt); color: var(--void); }
-
-/* ═══════════════════════════════════════════
-   GRID PAPER BACKGROUND (blueprint vibe)
-═══════════════════════════════════════════ */
-.grid-paper {
-  position: fixed; inset: 0; z-index: 0;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-  background-size: 40px 40px;
-  pointer-events: none;
-}
-.grid-paper::before {
-  content: ''; position: absolute; inset: 0;
-  background: radial-gradient(ellipse at top, transparent 0%, var(--void) 80%);
-}
-
-/* ═══════════════════════════════════════════
-   NAV - asymmetric, technical
-═══════════════════════════════════════════ */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  padding: 14px 18px;
-  display: grid; grid-template-columns: auto 1fr auto;
-  align-items: center; gap: 12px;
-  background: rgba(5,5,5,0.7);
-  backdrop-filter: blur(20px) saturate(1.2);
-  border-bottom: 1px solid var(--line);
-}
-.brand-mark {
-  display: flex; align-items: center; gap: 10px;
-  text-decoration: none;
-}
-.brand-bolt {
-  width: 32px; height: 32px;
-  background: var(--volt);
-  display: grid; place-items: center;
-  position: relative;
-  clip-path: polygon(40% 0, 100% 0, 60% 50%, 100% 50%, 0 100%, 40% 50%, 0 50%);
-}
-.brand-text {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800; font-size: 14px;
-  color: var(--bone); letter-spacing: -0.3px;
-  line-height: 1;
-}
-.brand-text small {
-  display: block; font-family: 'JetBrains Mono', monospace;
-  font-weight: 400; font-size: 8px;
-  color: var(--mute); letter-spacing: 1.5px;
-  margin-top: 2px;
-}
-.nav-status {
-  text-align: center;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--mute);
-  letter-spacing: 1.5px;
-  display: flex; align-items: center; justify-content: center; gap: 6px;
-}
-.nav-status .live-dot {
-  width: 6px; height: 6px; background: var(--neon); border-radius: 50%;
-  box-shadow: 0 0 8px var(--neon);
-  animation: pulse-live 1.5s infinite;
-}
-@keyframes pulse-live {
-  0%,100% { opacity: 1; }
-  50% { opacity: 0.4; }
-}
-.nav-cta {
-  font-family: 'JetBrains Mono', monospace;
-  background: var(--volt); color: var(--void);
-  font-size: 11px; font-weight: 700;
-  padding: 9px 14px;
-  text-decoration: none;
-  letter-spacing: 1px;
-  position: relative;
-  transition: all 0.15s;
-}
-.nav-cta:hover { background: var(--bone); transform: translate(-1px,-1px); box-shadow: 3px 3px 0 var(--volt); }
-
-/* ═══════════════════════════════════════════
-   HERO - massive, electric, alive
-═══════════════════════════════════════════ */
-.hero {
-  min-height: 100vh;
-  padding: 90px 18px 30px;
-  position: relative; z-index: 1;
-  display: flex; flex-direction: column;
-  overflow: hidden;
-}
-
-/* Animated voltage SVG behind hero */
-.voltage-bg {
-  position: absolute; inset: 0;
-  z-index: 0; pointer-events: none;
-  opacity: 0.4;
-}
-.voltage-bg svg { width: 100%; height: 100%; }
-.voltage-path {
-  fill: none;
-  stroke: var(--volt);
-  stroke-width: 1;
-  stroke-dasharray: 6 4;
-  animation: dash 20s linear infinite;
-}
-.voltage-path-2 {
-  stroke: var(--plasma);
-  stroke-dasharray: 3 8;
-  animation: dash 15s linear infinite reverse;
-}
-@keyframes dash {
-  to { stroke-dashoffset: -200; }
-}
-
-/* Mouse spotlight */
-.spotlight {
-  position: absolute; pointer-events: none;
-  width: 500px; height: 500px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255,232,0,0.10) 0%, transparent 60%);
-  transform: translate(-50%,-50%);
-  z-index: 0;
-  transition: opacity 0.3s;
-  opacity: 0;
-}
-.hero:hover .spotlight { opacity: 1; }
-
-.hero-content { position: relative; z-index: 2; }
-
-.hero-top-bar {
-  display: flex; justify-content: space-between;
-  align-items: center; margin-bottom: 40px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--mute);
-  letter-spacing: 1.5px;
-}
-.hero-top-bar span { display: flex; align-items: center; gap: 6px; }
-.tick { color: var(--neon); }
-
-.hero h1 {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: clamp(54px, 16vw, 110px);
-  line-height: 0.85; letter-spacing: -3.5px;
-  color: var(--bone);
-  margin-bottom: 32px;
-  position: relative;
-}
-.hero h1 .word {
-  display: block;
-  position: relative;
-}
-.hero h1 .italic {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic;
-  font-weight: 400;
-  color: var(--volt);
-  letter-spacing: -2px;
-}
-.hero h1 .outline {
-  -webkit-text-stroke: 1.5px var(--bone);
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-}
-.hero h1 .strike {
-  position: relative;
-  display: inline-block;
-}
-.hero h1 .strike::after {
-  content: '';
-  position: absolute; left: -4%; right: -4%;
-  top: 50%; height: 6px;
-  background: var(--plasma);
-  transform: translateY(-50%) rotate(-2deg);
-}
-
-/* Glitch hover on signature word */
-.glitch {
-  position: relative;
-  cursor: default;
-}
-.glitch::before, .glitch::after {
-  content: attr(data-text);
-  position: absolute; top: 0; left: 0;
-  width: 100%; height: 100%;
-  opacity: 0;
-}
-.glitch:hover::before {
-  opacity: 1;
-  color: var(--plasma);
-  animation: glitch-1 0.4s steps(4) infinite;
-}
-.glitch:hover::after {
-  opacity: 1;
-  color: var(--neon);
-  animation: glitch-2 0.4s steps(4) infinite;
-}
-@keyframes glitch-1 {
-  0%,100% { transform: translate(0); clip-path: inset(0 0 90% 0); }
-  20% { transform: translate(-3px,1px); clip-path: inset(40% 0 30% 0); }
-  40% { transform: translate(3px,-1px); clip-path: inset(70% 0 10% 0); }
-  60% { transform: translate(-2px,2px); clip-path: inset(10% 0 60% 0); }
-  80% { transform: translate(2px,-2px); clip-path: inset(50% 0 25% 0); }
-}
-@keyframes glitch-2 {
-  0%,100% { transform: translate(0); clip-path: inset(60% 0 20% 0); }
-  20% { transform: translate(3px,-1px); clip-path: inset(20% 0 50% 0); }
-  40% { transform: translate(-3px,1px); clip-path: inset(10% 0 80% 0); }
-  60% { transform: translate(2px,-2px); clip-path: inset(70% 0 5% 0); }
-  80% { transform: translate(-2px,2px); clip-path: inset(30% 0 45% 0); }
-}
-
-.hero-meta {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  margin: 24px 0 36px;
-  padding: 20px 0;
-  border-top: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
-}
-.hero-meta-block label {
-  display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--mute);
-  letter-spacing: 1.5px; margin-bottom: 6px;
-}
-.hero-meta-block p {
-  font-size: 13px; color: var(--bone);
-  line-height: 1.5;
-}
-.hero-meta-block p strong {
-  color: var(--volt); font-weight: 700;
-}
-
-.hero-actions {
-  display: flex; gap: 10px; flex-wrap: wrap;
-}
-.btn-volt {
-  font-family: 'JetBrains Mono', monospace;
-  background: var(--volt); color: var(--void);
-  font-size: 12px; font-weight: 700;
-  letter-spacing: 1.5px;
-  padding: 16px 22px;
-  text-decoration: none;
-  display: inline-flex; align-items: center; gap: 10px;
-  position: relative;
-  transition: all 0.15s;
-}
-.btn-volt:hover {
-  background: var(--bone);
-  transform: translate(-2px,-2px);
-  box-shadow: 5px 5px 0 var(--plasma);
-}
-.btn-volt::before {
-  content: ''; width: 8px; height: 8px;
-  background: var(--void);
-  display: inline-block;
-}
-.btn-line {
-  font-family: 'JetBrains Mono', monospace;
-  background: transparent; color: var(--bone);
-  font-size: 12px; font-weight: 700;
-  letter-spacing: 1.5px;
-  padding: 16px 22px;
-  text-decoration: none;
-  display: inline-flex; align-items: center; gap: 8px;
-  border: 1px solid var(--line-strong);
-  transition: all 0.15s;
-}
-.btn-line:hover { border-color: var(--volt); color: var(--volt); }
-
-.hero-foot {
-  margin-top: auto; padding-top: 50px;
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid var(--line);
-  gap: 0;
-}
-.hero-foot-item {
-  padding: 18px 0 0;
-  border-right: 1px solid var(--line);
-  padding-left: 12px;
-}
-.hero-foot-item:last-child { border-right: none; }
-.hero-foot-item:first-child { padding-left: 0; }
-.hero-foot-num {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 28px;
-  color: var(--bone);
-  line-height: 1;
-  letter-spacing: -1.5px;
-}
-.hero-foot-num .em { color: var(--volt); }
-.hero-foot-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 8px; color: var(--mute);
-  letter-spacing: 1.5px; margin-top: 6px;
-  text-transform: uppercase;
-}
-
-/* ═══════════════════════════════════════════
-   TICKER - brand names scrolling
-═══════════════════════════════════════════ */
-.ticker {
-  position: relative;
-  background: var(--volt);
-  color: var(--void);
-  padding: 18px 0;
-  overflow: hidden;
-  border-top: 1px solid var(--void);
-  border-bottom: 1px solid var(--void);
-}
-.ticker-track {
-  display: flex; gap: 60px;
-  animation: scroll 30s linear infinite;
-  white-space: nowrap;
-  width: max-content;
-}
-.ticker-item {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 28px;
-  letter-spacing: -1px;
-  display: flex; align-items: center; gap: 60px;
-}
-.ticker-item::after {
-  content: '✦';
-  font-size: 14px;
-  color: var(--plasma);
-}
-@keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-/* ═══════════════════════════════════════════
-   GENERAL SECTIONS
-═══════════════════════════════════════════ */
-section {
-  position: relative; z-index: 1;
-  padding: 80px 18px;
-}
-
-.sec-tag {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--volt);
-  letter-spacing: 2px;
-  margin-bottom: 18px;
-  text-transform: uppercase;
-}
-.sec-tag::before {
-  content: '';
-  width: 30px; height: 1px; background: var(--volt);
-}
-
-.sec-h2 {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: clamp(36px, 10vw, 64px);
-  line-height: 0.9; letter-spacing: -2px;
-  color: var(--bone);
-  margin-bottom: 18px;
-}
-.sec-h2 .italic {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic; font-weight: 400;
-  color: var(--volt); letter-spacing: -1px;
-}
-.sec-sub {
-  font-size: 15px; color: var(--mute);
-  line-height: 1.6; max-width: 460px;
-  margin-bottom: 40px;
-}
-
-/* ═══════════════════════════════════════════
-   ABOUT / MANIFESTO
-═══════════════════════════════════════════ */
-.manifesto {
-  position: relative;
-  padding: 100px 18px 80px;
-}
-.manifesto-quote {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic; font-weight: 400;
-  font-size: clamp(28px, 8vw, 56px);
-  line-height: 1.05; letter-spacing: -1.5px;
-  color: var(--bone);
-  margin: 30px 0;
-  position: relative;
-}
-.manifesto-quote::before {
-  content: '"';
-  position: absolute;
-  left: -8px; top: -40px;
-  font-size: 140px; color: var(--volt);
-  line-height: 1;
-  opacity: 0.6;
-}
-.manifesto-quote em {
-  color: var(--volt);
-  font-style: italic;
-}
-.manifesto-sig {
-  display: flex; align-items: center; gap: 14px;
-  margin-top: 40px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--mute);
-  letter-spacing: 1.5px;
-}
-.manifesto-sig::before {
-  content: ''; width: 40px; height: 1px;
-  background: var(--volt);
-}
-
-/* ═══════════════════════════════════════════
-   VISION / MISSION CARDS
-═══════════════════════════════════════════ */
-.vm-grid {
-  display: grid; gap: 14px;
-  margin-top: 40px;
-}
-.vm-card {
-  border: 1px solid var(--line-strong);
-  padding: 28px 22px;
-  position: relative;
-  background: var(--char);
-  transition: all 0.3s;
-  overflow: hidden;
-}
-.vm-card::before {
-  content: ''; position: absolute;
-  top: 0; left: 0;
-  width: 4px; height: 100%;
-  background: var(--volt);
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: transform 0.4s ease;
-}
-.vm-card:hover::before { transform: scaleY(1); }
-.vm-card:hover { background: var(--steel); }
-.vm-card-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--volt);
-  letter-spacing: 2px; margin-bottom: 14px;
-}
-.vm-card h3 {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 28px;
-  letter-spacing: -1.2px;
-  color: var(--bone);
-  margin-bottom: 12px;
-  line-height: 1;
-}
-.vm-card h3 .italic {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic; font-weight: 400;
-  color: var(--volt);
-}
-.vm-card p {
-  font-size: 14px; color: var(--mute);
-  line-height: 1.6;
-}
-
-/* ═══════════════════════════════════════════
-   SERVICES - giant numbered list
-═══════════════════════════════════════════ */
-.services { padding-bottom: 100px; }
-.svc-list { margin-top: 40px; }
-.svc-row {
-  display: grid;
-  grid-template-columns: 44px 1fr auto;
-  align-items: center; gap: 16px;
-  padding: 24px 0;
-  border-bottom: 1px solid var(--line);
-  cursor: pointer;
-  position: relative;
-  transition: all 0.3s;
-}
-.svc-row::before {
-  content: ''; position: absolute;
-  left: 0; bottom: 0; height: 1px;
-  width: 0;
-  background: var(--volt);
-  transition: width 0.4s ease;
-}
-.svc-row:hover::before { width: 100%; }
-.svc-row:hover .svc-name { color: var(--volt); transform: translateX(8px); }
-.svc-row:hover .svc-arrow { color: var(--volt); }
-.svc-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; color: var(--mute);
-  letter-spacing: 1px;
-}
-.svc-name {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 700;
-  font-size: clamp(20px, 5.5vw, 28px);
-  color: var(--bone);
-  letter-spacing: -0.8px;
-  transition: all 0.3s;
-  line-height: 1.1;
-}
-.svc-cat {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
-  color: var(--mute);
-  letter-spacing: 1.5px;
-  display: block;
-  margin-top: 4px;
-  text-transform: uppercase;
-}
-.svc-arrow {
-  color: var(--mute);
-  font-size: 18px;
-  transition: color 0.3s;
-}
-
-/* ═══════════════════════════════════════════
-   CLIENT WALL - flexing
-═══════════════════════════════════════════ */
-.clients-sec {
-  background: var(--char);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.client-wall {
-  display: grid; gap: 1px;
-  background: var(--line-strong);
-  border: 1px solid var(--line-strong);
-  margin-top: 40px;
-  grid-template-columns: repeat(2, 1fr);
-}
-.client-tile {
-  background: var(--ink);
-  padding: 28px 18px;
-  text-align: center;
-  position: relative;
-  transition: all 0.3s;
-  min-height: 130px;
-  display: flex; flex-direction: column;
-  justify-content: center;
-  cursor: pointer;
-}
-.client-tile:hover {
-  background: var(--volt);
-  color: var(--void);
-}
-.client-tile:hover .client-cat { color: var(--void); opacity: 0.7; }
-.client-tile:hover .client-name { color: var(--void); }
-.client-num {
-  position: absolute;
-  top: 10px; left: 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--mute);
-  letter-spacing: 1px;
-}
-.client-tile:hover .client-num { color: var(--void); opacity: 0.5; }
-.client-name {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 22px;
-  color: var(--bone);
-  letter-spacing: -0.8px;
-  margin-bottom: 6px;
-  transition: color 0.3s;
-}
-.client-cat {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
-  color: var(--mute);
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  transition: all 0.3s;
-}
-
-/* ═══════════════════════════════════════════
-   PROCESS - timeline rail
-═══════════════════════════════════════════ */
-.process { background: var(--void); }
-.timeline {
-  position: relative;
-  margin-top: 50px;
-  padding-left: 32px;
-}
-.timeline::before {
-  content: ''; position: absolute;
-  left: 11px; top: 0; bottom: 0;
-  width: 1px; background: var(--line-strong);
-}
-.tl-item {
-  position: relative;
-  padding-bottom: 36px;
-}
-.tl-item:last-child { padding-bottom: 0; }
-.tl-dot {
-  position: absolute;
-  left: -32px; top: 4px;
-  width: 22px; height: 22px;
-  border-radius: 50%;
-  background: var(--void);
-  border: 1.5px solid var(--volt);
-  display: grid; place-items: center;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; font-weight: 700;
-  color: var(--volt);
-}
-.tl-item.active .tl-dot {
-  background: var(--volt);
-  color: var(--void);
-  box-shadow: 0 0 0 6px rgba(255,232,0,0.15);
-}
-.tl-step {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px;
-  color: var(--volt);
-  letter-spacing: 1.5px;
-  margin-bottom: 4px;
-}
-.tl-title {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 22px; letter-spacing: -0.8px;
-  color: var(--bone);
-  margin-bottom: 8px;
-  line-height: 1.1;
-}
-.tl-desc {
-  font-size: 13px;
-  color: var(--mute);
-  line-height: 1.6;
-}
-
-/* ═══════════════════════════════════════════
-   COVERAGE - states
-═══════════════════════════════════════════ */
-.coverage {
-  background: var(--char);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.states-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 10px; margin-top: 40px;
-}
-.state-card {
-  border: 1px solid var(--line-strong);
-  padding: 24px 18px;
-  position: relative;
-  background: var(--ink);
-  transition: all 0.3s;
-  overflow: hidden;
-}
-.state-card:hover {
-  border-color: var(--volt);
-  background: var(--steel);
-}
-.state-card-corner {
-  position: absolute;
-  top: 12px; right: 12px;
-  width: 6px; height: 6px;
-  background: var(--neon);
-  border-radius: 50%;
-  box-shadow: 0 0 10px var(--neon);
-  animation: pulse-live 1.8s infinite;
-}
-.state-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--volt);
-  letter-spacing: 1.5px; margin-bottom: 12px;
-}
-.state-name {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 18px;
-  color: var(--bone);
-  letter-spacing: -0.6px;
-  line-height: 1;
-  margin-bottom: 6px;
-}
-.state-cities {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--mute);
-  letter-spacing: 0.5px;
-}
-
-/* ═══════════════════════════════════════════
-   PROJECTS GALLERY - CATEGORY CAROUSEL
-   Each card auto-loads images from /images/{slug}/1.jpg, 2.jpg, etc.
-═══════════════════════════════════════════ */
-.gallery { padding-bottom: 100px; }
-.project-grid {
-  display: grid; grid-template-columns: 1fr;
-  gap: 14px; margin-top: 40px;
-}
-.project-card {
-  background: var(--char);
-  border: 1px solid var(--line-strong);
-  overflow: hidden;
-  transition: all 0.3s;
-  position: relative;
-}
-.project-card:hover {
-  border-color: var(--volt);
-  transform: translateY(-3px);
-}
-.project-viz {
-  height: 220px;
-  position: relative;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line-strong);
-  background: var(--ink);
-}
-.project-slides {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-}
-.project-slide {
-  position: absolute; inset: 0;
-  background-size: cover;
-  background-position: center;
-  background-color: var(--ink);
-  opacity: 0;
-  transition: opacity 0.6s ease;
-}
-.project-slide.active { opacity: 1; }
-
-/* Schematic overlay sits on TOP of photos (or shows alone if no photos yet) */
-.project-schematic {
-  position: absolute; inset: 0;
-  pointer-events: none;
-  z-index: 2;
-}
-.project-schematic svg { width: 100%; height: 100%; display: block; }
-
-/* Dark gradient overlay for text readability */
-.project-viz::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(5,5,5,0.2) 0%, rgba(5,5,5,0.85) 100%);
-  z-index: 3;
-  pointer-events: none;
-}
-/* When there's no image yet, hide the dark overlay so schematic stands out */
-.project-viz.empty::after { opacity: 0.3; }
-.project-viz.empty .project-schematic svg { opacity: 1; }
-.project-viz.has-photo .project-schematic svg {
-  opacity: 0.5;
-  mix-blend-mode: screen;
-}
-
-.project-overlay {
-  position: absolute;
-  top: 12px; left: 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
-  color: var(--volt);
-  letter-spacing: 1.5px;
-  background: rgba(5,5,5,0.7);
-  padding: 5px 9px;
-  backdrop-filter: blur(4px);
-  z-index: 4;
-}
-.project-watermark {
-  position: absolute;
-  inset: 0;
-  display: grid; place-items: center;
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 70px;
-  letter-spacing: -3px;
-  color: rgba(255,232,0,0.06);
-  pointer-events: none;
-  z-index: 1;
-}
-.project-viz.has-photo .project-watermark { display: none; }
-
-/* Dot indicators for slideshow */
-.project-dots {
-  position: absolute;
-  bottom: 10px; left: 12px;
-  display: flex; gap: 5px;
-  z-index: 4;
-}
-.project-dots .dot {
-  width: 14px; height: 3px;
-  background: rgba(255,255,255,0.3);
-  transition: background 0.3s;
-  border-radius: 0;
-}
-.project-dots .dot.active { background: var(--volt); }
-.project-viz.empty .project-dots { display: none; }
-
-/* Photo count badge — shows "+3 photos" when there are multiple */
-.project-photo-count {
-  position: absolute;
-  bottom: 10px; right: 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
-  color: var(--bone);
-  letter-spacing: 1px;
-  background: rgba(5,5,5,0.7);
-  padding: 4px 8px;
-  backdrop-filter: blur(4px);
-  z-index: 4;
-  display: none;
-}
-.project-viz.has-photo .project-photo-count { display: block; }
-
-.project-body { padding: 18px; }
-.project-cat {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px;
-  color: var(--volt);
-  letter-spacing: 1.5px;
-  margin-bottom: 8px;
-  display: block;
-}
-.project-title {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 18px;
-  color: var(--bone);
-  letter-spacing: -0.6px;
-  margin-bottom: 6px;
-  line-height: 1.1;
-}
-.project-desc {
-  font-size: 12px;
-  color: var(--mute);
-  line-height: 1.5;
-}
-
-/* ═══════════════════════════════════════════
-   BIG CTA - "let's wire it"
-═══════════════════════════════════════════ */
-.big-cta {
-  background: var(--volt);
-  color: var(--void);
-  padding: 80px 18px;
-  position: relative;
-  overflow: hidden;
-  border-top: 2px solid var(--void);
-  border-bottom: 2px solid var(--void);
-}
-.big-cta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(0,0,0,0.04) 40px, rgba(0,0,0,0.04) 41px);
-  pointer-events: none;
-}
-.big-cta-content { position: relative; z-index: 2; }
-.big-cta-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; font-weight: 700;
-  letter-spacing: 2px;
-  color: var(--void);
-  margin-bottom: 14px;
-  display: inline-block;
-}
-.big-cta h2 {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: clamp(40px, 12vw, 80px);
-  line-height: 0.9; letter-spacing: -3px;
-  color: var(--void);
-  margin-bottom: 24px;
-}
-.big-cta h2 .italic {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic; font-weight: 400;
-}
-.big-cta-buttons {
-  display: flex; gap: 10px; flex-wrap: wrap;
-  margin-top: 28px;
-}
-.cta-call {
-  background: var(--void); color: var(--volt);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px; font-weight: 700;
-  letter-spacing: 1.5px;
-  padding: 18px 22px;
-  text-decoration: none;
-  display: inline-flex; align-items: center; gap: 12px;
-  transition: all 0.15s;
-}
-.cta-call:hover {
-  background: var(--plasma);
-  color: var(--void);
-  transform: translate(-2px,-2px);
-  box-shadow: 5px 5px 0 var(--void);
-}
-.cta-call-icon {
-  width: 24px; height: 24px;
-  background: var(--volt); color: var(--void);
-  display: grid; place-items: center;
-  border-radius: 50%; font-size: 12px;
-}
-.cta-mail {
-  background: transparent; color: var(--void);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px; font-weight: 700;
-  letter-spacing: 1.5px;
-  padding: 18px 22px;
-  text-decoration: none;
-  border: 1.5px solid var(--void);
-  transition: all 0.15s;
-}
-.cta-mail:hover { background: var(--void); color: var(--volt); }
-
-/* ═══════════════════════════════════════════
-   CONTACT
-═══════════════════════════════════════════ */
-.contact {
-  background: var(--void);
-}
-.contact-grid {
-  display: grid; gap: 1px;
-  background: var(--line-strong);
-  border: 1px solid var(--line-strong);
-  margin-top: 40px;
-}
-.contact-cell {
-  background: var(--ink);
-  padding: 24px 20px;
-  display: grid; grid-template-columns: 1fr auto;
-  gap: 14px; align-items: center;
-  text-decoration: none;
-  transition: all 0.3s;
-  position: relative;
-}
-.contact-cell:hover { background: var(--char); }
-.contact-cell:hover .contact-val { color: var(--volt); }
-.contact-cell-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--mute);
-  letter-spacing: 1.5px;
-  margin-bottom: 4px;
-}
-.contact-val {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 700;
-  font-size: 15px;
-  color: var(--bone);
-  word-break: break-word;
-  transition: color 0.3s;
-  letter-spacing: -0.3px;
-}
-.contact-cell-arrow {
-  font-family: 'JetBrains Mono', monospace;
-  color: var(--volt); font-size: 14px;
-}
-
-/* ═══════════════════════════════════════════
-   FOOTER
-═══════════════════════════════════════════ */
-footer {
-  background: var(--ink);
-  padding: 40px 20px 24px;
-  border-top: 1px solid var(--line);
-  position: relative; z-index: 1;
-}
-.foot-top {
-  display: grid; grid-template-columns: 1fr;
-  gap: 24px; margin-bottom: 30px;
-}
-.foot-brand {
-  display: flex; align-items: center; gap: 10px;
-  margin-bottom: 8px;
-}
-.foot-brand-bolt {
-  width: 36px; height: 36px;
-  background: var(--volt);
-  clip-path: polygon(40% 0, 100% 0, 60% 50%, 100% 50%, 0 100%, 40% 50%, 0 50%);
-}
-.foot-brand-text {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 18px; color: var(--bone);
-  letter-spacing: -0.5px;
-}
-.foot-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; color: var(--mute);
-  letter-spacing: 1px; line-height: 1.7;
-}
-.foot-bottom {
-  border-top: 1px solid var(--line);
-  padding-top: 20px;
-  display: flex; justify-content: space-between;
-  align-items: center; flex-wrap: wrap; gap: 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; color: var(--mute);
-  letter-spacing: 1px;
-}
-.foot-bottom .heart { color: var(--plasma); }
-
-/* ═══════════════════════════════════════════
-   WHATSAPP FLOATING BUTTON
-═══════════════════════════════════════════ */
-.wa-float {
-  position: fixed;
-  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
-  right: 20px;
-  z-index: 200;
-  background: #25D366;
-  color: white;
-  width: 58px; height: 58px;
-  border-radius: 50%;
-  display: grid; place-items: center;
-  text-decoration: none;
-  font-size: 28px;
-  box-shadow: 0 8px 24px rgba(37,211,102,0.45), 0 0 0 6px rgba(37,211,102,0.15);
-  transition: all 0.25s;
-  animation: wa-bob 3s ease-in-out infinite;
-}
-@keyframes wa-bob {
-  0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-4px); }
-}
-.wa-float:hover {
-  transform: scale(1.08);
-  box-shadow: 0 12px 32px rgba(37,211,102,0.6), 0 0 0 10px rgba(37,211,102,0.2);
-}
-.wa-float::before {
-  content: 'CHAT';
-  position: absolute;
-  right: 68px;
-  background: var(--void);
-  color: var(--volt);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; font-weight: 700;
-  padding: 6px 10px;
-  letter-spacing: 1.5px;
-  white-space: nowrap;
-  opacity: 0;
-  transform: translateX(8px);
-  transition: all 0.25s;
-  pointer-events: none;
-}
-.wa-float:hover::before {
-  opacity: 1;
-  transform: translateX(0);
-}
-
-/* ═══════════════════════════════════════════
-   SCROLL CUE (hero bottom hint)
-═══════════════════════════════════════════ */
-.scroll-cue {
-  position: absolute;
-  bottom: 18px; left: 50%;
-  transform: translateX(-50%);
-  display: flex; flex-direction: column;
-  align-items: center; gap: 6px;
-  z-index: 3; pointer-events: none;
-  opacity: 0.5;
-}
-.scroll-cue-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 8px; color: var(--mute);
-  letter-spacing: 1.5px;
-}
-.scroll-cue-line {
-  width: 1px; height: 24px;
-  background: var(--volt);
-  position: relative;
-  overflow: hidden;
-}
-.scroll-cue-line::after {
-  content: '';
-  position: absolute;
-  top: -100%; left: 0; right: 0; height: 50%;
-  background: var(--bone);
-  animation: scroll-trickle 2s ease-in-out infinite;
-}
-@keyframes scroll-trickle {
-  0% { top: -50%; }
-  100% { top: 100%; }
-}
-
-/* ═══════════════════════════════════════════
-   PROJECT PHOTO PLACEHOLDERS (image-ready)
-═══════════════════════════════════════════ */
-.project-viz.has-img {
-  background-size: cover;
-  background-position: center;
-  background-color: var(--char);
-}
-.project-viz.has-img svg { opacity: 0.4; mix-blend-mode: screen; }
-.project-viz.has-img::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: linear-gradient(180deg, transparent 0%, rgba(5,5,5,0.7) 100%);
-  pointer-events: none;
-}
-
-/* ═══════════════════════════════════════════
-   RFP / CONTACT FORM
-═══════════════════════════════════════════ */
-.rfp-section {
-  background: var(--char);
-  border-top: 1px solid var(--line);
-  position: relative;
-}
-.rfp-wrap {
-  margin-top: 40px;
-  display: grid; gap: 20px;
-}
-.rfp-form {
-  background: var(--ink);
-  border: 1px solid var(--line-strong);
-  padding: 28px 22px;
-  position: relative;
-}
-.rfp-form::before {
-  content: '// PROJECT_BRIEF.txt';
-  position: absolute;
-  top: -10px; left: 18px;
-  background: var(--char);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--volt);
-  letter-spacing: 1.5px;
-  padding: 2px 10px;
-}
-.rfp-field {
-  margin-bottom: 16px;
-}
-.rfp-field label {
-  display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 9px; color: var(--mute);
-  letter-spacing: 1.5px; margin-bottom: 6px;
-  text-transform: uppercase;
-}
-.rfp-field input,
-.rfp-field select,
-.rfp-field textarea {
-  width: 100%;
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid var(--line-strong);
-  color: var(--bone);
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-size: 15px; font-weight: 500;
-  padding: 8px 0;
-  outline: none;
-  transition: border-color 0.2s;
-}
-.rfp-field input:focus,
-.rfp-field select:focus,
-.rfp-field textarea:focus {
-  border-bottom-color: var(--volt);
-}
-.rfp-field textarea {
-  resize: vertical; min-height: 70px;
-  font-family: 'Bricolage Grotesque', sans-serif;
-}
-.rfp-field select option {
-  background: var(--ink); color: var(--bone);
-}
-.rfp-row {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
-}
-.rfp-submit {
-  width: 100%;
-  background: var(--volt);
-  color: var(--void);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 12px; font-weight: 700;
-  letter-spacing: 1.5px;
-  padding: 18px;
-  border: none;
-  cursor: pointer;
-  margin-top: 8px;
-  transition: all 0.15s;
-  text-transform: uppercase;
-}
-.rfp-submit:hover {
-  transform: translate(-2px,-2px);
-  box-shadow: 5px 5px 0 var(--plasma);
-}
-.rfp-aside {
-  padding: 0 4px;
-}
-.rfp-aside h3 {
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 800;
-  font-size: 22px; letter-spacing: -0.6px;
-  color: var(--bone);
-  margin-bottom: 14px;
-  line-height: 1.1;
-}
-.rfp-aside h3 .italic {
-  font-family: 'Instrument Serif', serif;
-  font-style: italic; font-weight: 400;
-  color: var(--volt);
-}
-.rfp-aside ul {
-  list-style: none;
-  margin: 18px 0 0;
-}
-.rfp-aside li {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; color: var(--mute);
-  letter-spacing: 0.5px;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--line);
-  display: flex; align-items: center; gap: 10px;
-}
-.rfp-aside li::before {
-  content: '✓';
-  color: var(--volt);
-  font-weight: 700;
-}
-.rfp-aside p {
-  font-size: 13px;
-  color: var(--mute);
-  line-height: 1.6;
-  margin-bottom: 8px;
-}
-
-/* ═══════════════════════════════════════════
-   SCROLL REVEAL
-═══════════════════════════════════════════ */
-.reveal {
-  opacity: 0; transform: translateY(40px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
-}
-.reveal.in { opacity: 1; transform: translateY(0); }
-
-/* ═══════════════════════════════════════════
-   RESPONSIVE
-═══════════════════════════════════════════ */
-@media (min-width: 720px) {
-  section { padding: 120px 50px; }
-  .hero { padding: 130px 50px 50px; }
-  .manifesto { padding: 120px 50px 100px; }
-  .hero-meta { grid-template-columns: 1fr 1fr 1fr; }
-  .vm-grid { grid-template-columns: 1fr 1fr; }
-  .client-wall { grid-template-columns: repeat(3, 1fr); }
-  .states-grid { grid-template-columns: repeat(3, 1fr); }
-  .project-grid { grid-template-columns: 1fr 1fr 1fr; }
-  .contact-grid { grid-template-columns: repeat(3, 1fr); }
-  .foot-top { grid-template-columns: 2fr 1fr; }
-  .big-cta { padding: 120px 50px; }
-  .rfp-wrap { grid-template-columns: 1fr 1.2fr; gap: 40px; align-items: start; }
-  .rfp-form { padding: 36px 32px; }
-}
+dialog{padding:0;border:0;background:none;max-width:100vw;max-height:100dvh;margin:auto}
+dialog::backdrop{background:rgba(7,14,32,.93)}
+dialog img{display:block;max-width:96vw;max-height:82dvh}
+dialog .btn{display:flex;margin:14px auto 0;background:#fff;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="grid-paper"></div>
+<div class="bar"><div class="wrap">
+<a class="brand" href="#top"><svg viewBox="0 0 26 32" aria-hidden="true"><rect width="26" height="32" rx="5" fill="#fff"/><rect x="5" y="5" width="16" height="22" rx="2" fill="#D5DDE8"/><path d="M5 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9H5z" fill="#FFC42E"/></svg><span>Sangam Electricals</span></a>
+<a class="nav" href="#services">Services</a>
+<a class="nav" href="#work">Our work</a>
+<a class="nav" href="#brief">Get a quote</a>
+<a class="tel" href="tel:+919000364477">9000364477</a>
+</div></div>
 
-<!-- ═══ NAV ═══ -->
-<nav>
-  <a href="#" class="brand-mark">
-    <div class="brand-bolt"></div>
-    <div class="brand-text">
-      SANGAM
-      <small>EST · 2014</small>
-    </div>
-  </a>
-  <div class="nav-status">
-    <span class="live-dot"></span> ONLINE
-  </div>
-  <a href="tel:9000364477" class="nav-cta">CALL NOW</a>
-</nav>
-
-<!-- ═══ HERO ═══ -->
-<section class="hero" id="top">
-  <!-- Animated voltage lines -->
-  <div class="voltage-bg">
-    <svg viewBox="0 0 400 800" preserveAspectRatio="none">
-      <path class="voltage-path" d="M 0 100 L 80 100 L 100 80 L 160 80 L 180 120 L 260 120 L 280 90 L 400 90" />
-      <path class="voltage-path" d="M 0 250 L 60 250 L 90 220 L 200 220 L 220 260 L 310 260 L 340 230 L 400 230" />
-      <path class="voltage-path-2" d="M 0 400 L 120 400 L 150 370 L 240 370 L 270 410 L 350 410 L 400 380" />
-      <path class="voltage-path" d="M 0 550 L 90 550 L 130 520 L 220 520 L 250 560 L 330 560 L 400 530" />
-      <path class="voltage-path-2" d="M 0 680 L 110 680 L 140 650 L 230 650 L 260 690 L 360 690 L 400 660" />
-      <!-- Connection dots -->
-      <circle cx="100" cy="80" r="3" fill="#FFE800"/>
-      <circle cx="180" cy="120" r="3" fill="#FFE800"/>
-      <circle cx="280" cy="90" r="3" fill="#FFE800"/>
-      <circle cx="90" cy="220" r="3" fill="#FFE800"/>
-      <circle cx="220" cy="260" r="3" fill="#FFE800"/>
-      <circle cx="150" cy="370" r="3" fill="#FF5C00"/>
-      <circle cx="270" cy="410" r="3" fill="#FF5C00"/>
-      <circle cx="130" cy="520" r="3" fill="#FFE800"/>
-      <circle cx="250" cy="560" r="3" fill="#FFE800"/>
-    </svg>
-  </div>
-
-  <div class="spotlight" id="spotlight"></div>
-
-  <div class="hero-content">
-    <div class="hero-top-bar">
-      <span><span class="tick">▸</span> [SANGAM_ELECTRICALS.v11]</span>
-      <span>HYDERABAD ↔ INDIA</span>
-    </div>
-
-    <h1>
-      <span class="word">WE WIRE</span>
-      <span class="word italic">the brands</span>
-      <span class="word glitch" data-text="YOU LOVE.">YOU LOVE.</span>
-    </h1>
-
-    <div class="hero-meta">
-      <div class="hero-meta-block">
-        <label>// WHAT</label>
-        <p>Turnkey <strong>electrical, HVAC & fit-out</strong> contractors for retail and commercial projects.</p>
-      </div>
-      <div class="hero-meta-block">
-        <label>// WHO</label>
-        <p>Bulgari · Nykaa · RADO · Subway · Ethos · <strong>The Sleep Co.</strong></p>
-      </div>
-    </div>
-
-    <div class="hero-actions">
-      <a href="#services" class="btn-volt">SEE CAPABILITIES</a>
-      <a href="tel:9000364477" class="btn-line">📞 9000364477 ↗</a>
-    </div>
-
-    <div class="hero-foot">
-      <div class="hero-foot-item">
-        <div class="hero-foot-num">11<span class="em">+</span></div>
-        <div class="hero-foot-label">Years</div>
-      </div>
-      <div class="hero-foot-item">
-        <div class="hero-foot-num">06</div>
-        <div class="hero-foot-label">States</div>
-      </div>
-      <div class="hero-foot-item">
-        <div class="hero-foot-num">09</div>
-        <div class="hero-foot-label">Services</div>
-      </div>
-      <div class="hero-foot-item">
-        <div class="hero-foot-num">A<span class="em">+</span></div>
-        <div class="hero-foot-label">Tier</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-cue">
-    <span class="scroll-cue-label">SCROLL</span>
-    <div class="scroll-cue-line"></div>
-  </div>
-</section>
-
-<!-- ═══ TICKER ═══ -->
-<div class="ticker">
-  <div class="ticker-track">
-    <div class="ticker-item">NYKAA</div>
-    <div class="ticker-item">RADO</div>
-    <div class="ticker-item">SUBWAY</div>
-    <div class="ticker-item">BULGARI</div>
-    <div class="ticker-item">ETHOS</div>
-    <div class="ticker-item">THE SLEEP CO.</div>
-    <div class="ticker-item">TISSOT</div>
-    <div class="ticker-item">SEIKO</div>
-    <div class="ticker-item">NYKAA</div>
-    <div class="ticker-item">SUBWAY</div>
-    <div class="ticker-item">BULGARI</div>
-    <div class="ticker-item">ETHOS</div>
-    <div class="ticker-item">THE SLEEP CO.</div>
-    <div class="ticker-item">TISSOT</div>
-    <div class="ticker-item">SEIKO</div>
-  </div>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="say">
+<h1>We wire the brands you love.</h1>
+<p>Electrical, HVAC and fit-out contractors for shops, showrooms and offices. Hyderabad, since 2014.</p>
 </div>
-
-<!-- ═══ MANIFESTO ═══ -->
-<section class="manifesto reveal" id="about">
-  <div class="sec-tag">↳ MANIFESTO / 001</div>
-  <div class="manifesto-quote">
-    A brand doesn't open a store. <em>It opens an experience.</em> We make sure every light, every outlet, every cable behind that experience —<em>works.</em>
-  </div>
-  <div class="manifesto-sig">SANGAM ELECTRICALS · SINCE 2014</div>
-</section>
-
-<!-- ═══ VISION + MISSION ═══ -->
-<section>
-  <div class="reveal">
-    <div class="sec-tag">↳ NORTH STAR / 002</div>
-    <h2 class="sec-h2">Vision <span class="italic">&</span><br>Mission.</h2>
-  </div>
-
-  <div class="vm-grid reveal">
-    <div class="vm-card">
-      <div class="vm-card-num">// V_001</div>
-      <h3>Become the <span class="italic">benchmark</span></h3>
-      <p>Leading provider of innovative and sustainable electrical solutions in our market — consistently exceeding what the industry calls "standard."</p>
-    </div>
-    <div class="vm-card">
-      <div class="vm-card-num">// M_001</div>
-      <h3>Service that <span class="italic">stays</span></h3>
-      <p>Highest-quality execution with exceptional service — turning a one-time client into a ten-year relationship. Every site. Every brand.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SERVICES ═══ -->
-<section class="services" id="services">
-  <div class="reveal">
-    <div class="sec-tag">↳ CAPABILITIES / 003</div>
-    <h2 class="sec-h2">Nine trades.<br><span class="italic">One contractor.</span></h2>
-    <p class="sec-sub">Every scope a retail or commercial fit-out demands — handled in-house, no sub-contracting chaos, one PM accountable end-to-end.</p>
-  </div>
-
-  <div class="svc-list reveal">
-    <div class="svc-row">
-      <div class="svc-num">/01</div>
-      <div>
-        <div class="svc-name">New Construction Wiring</div>
-        <span class="svc-cat">FOUNDATIONAL · GREENFIELD</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/02</div>
-      <div>
-        <div class="svc-name">Residential & Commercial Wiring</div>
-        <span class="svc-cat">OUTLETS · SWITCHES · LIGHTING</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/03</div>
-      <div>
-        <div class="svc-name">CCTV & Networking</div>
-        <span class="svc-cat">SECURITY · LOW VOLTAGE</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/04</div>
-      <div>
-        <div class="svc-name">HVAC Installations</div>
-        <span class="svc-cat">CLIMATE · AIRFLOW</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/05</div>
-      <div>
-        <div class="svc-name">Firefighting Systems</div>
-        <span class="svc-cat">SAFETY · COMPLIANCE</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/06</div>
-      <div>
-        <div class="svc-name">Plumbing</div>
-        <span class="svc-cat">WATER · DRAINAGE</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/07</div>
-      <div>
-        <div class="svc-name">Civil Service</div>
-        <span class="svc-cat">STRUCTURE · MASONRY</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/08</div>
-      <div>
-        <div class="svc-name">False Ceiling & POP Work</div>
-        <span class="svc-cat">FINISH · INTERIOR</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-    <div class="svc-row">
-      <div class="svc-num">/09</div>
-      <div>
-        <div class="svc-name">Glass Fixing</div>
-        <span class="svc-cat">FACADE · DISPLAY</span>
-      </div>
-      <div class="svc-arrow">↗</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ CLIENT WALL ═══ -->
-<section class="clients-sec" id="clients">
-  <div class="reveal">
-    <div class="sec-tag">↳ ROSTER / 004</div>
-    <h2 class="sec-h2">Brands that <span class="italic">don't compromise.</span></h2>
-    <p class="sec-sub">A short list of names that picked us. Hover — they light up. So do the stores we built for them.</p>
-  </div>
-
-  <div class="client-wall reveal">
-    <div class="client-tile">
-      <span class="client-num">/01</span>
-      <div class="client-name">NYKAA</div>
-      <div class="client-cat">BEAUTY · RETAIL</div>
-    </div>
-    <div class="client-tile">
-      <span class="client-num">/02</span>
-      <div class="client-name">BULGARI</div>
-      <div class="client-cat">LUXURY · JEWELLERY</div>
-    </div>
-    <div class="client-tile">
-      <span class="client-num">/03</span>
-      <div class="client-name">RADO</div>
-      <div class="client-cat">FASHION · WATCHES</div>
-    </div>
-    <div class="client-tile">
-      <span class="client-num">/04</span>
-      <div class="client-name">SUBWAY</div>
-      <div class="client-cat">F&B · QSR</div>
-    </div>
-    <div class="client-tile">
-      <span class="client-num">/05</span>
-      <div class="client-name">ETHOS</div>
-      <div class="client-cat">LUXURY · WATCHES</div>
-    </div>
-    <div class="client-tile">
-      <span class="client-num">/06</span>
-      <div class="client-name">SLEEP CO.</div>
-      <div class="client-cat">MATTRESS · D2C</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ PROCESS ═══ -->
-<section class="process">
-  <div class="reveal">
-    <div class="sec-tag">↳ METHOD / 005</div>
-    <h2 class="sec-h2">From walk-through<br><span class="italic">to handover.</span></h2>
-    <p class="sec-sub">Same playbook on every site. That's why retail rollout managers keep our number on speed-dial.</p>
-  </div>
-
-  <div class="timeline reveal">
-    <div class="tl-item active">
-      <div class="tl-dot">01</div>
-      <div class="tl-step">// PHASE_001</div>
-      <div class="tl-title">Site Survey</div>
-      <div class="tl-desc">We walk the site, study drawings, flag every constraint before quoting. No vague estimates, no surprise variations on day 14.</div>
-    </div>
-    <div class="tl-item active">
-      <div class="tl-dot">02</div>
-      <div class="tl-step">// PHASE_002</div>
-      <div class="tl-title">BOQ & Schedule</div>
-      <div class="tl-desc">Itemized quotation with brand-approved materials. A schedule built backward from your launch date — every milestone visible.</div>
-    </div>
-    <div class="tl-item active">
-      <div class="tl-dot">03</div>
-      <div class="tl-step">// PHASE_003</div>
-      <div class="tl-title">Execute & Coordinate</div>
-      <div class="tl-desc">Trained crew. Daily progress reports. Wiring, HVAC, firefighting, ceiling, glass — all coordinated under one accountable PM.</div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-dot">04</div>
-      <div class="tl-step">// PHASE_004</div>
-      <div class="tl-title">Handover + Support</div>
-      <div class="tl-desc">Testing, sign-off, documentation. And we still answer the phone six months after the cheque clears — that's the promise.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ COVERAGE ═══ -->
-<section class="coverage">
-  <div class="reveal">
-    <div class="sec-tag">↳ COVERAGE / 006</div>
-    <h2 class="sec-h2">All of <span class="italic">South India.</span></h2>
-    <p class="sec-sub">Active deployment across every major South Indian state plus Maharashtra. Regional crews, single point-of-contact, zero coordination chaos.</p>
-  </div>
-
-  <div class="states-grid reveal">
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/HQ</div>
-      <div class="state-name">TELANGANA</div>
-      <div class="state-cities">HYDERABAD</div>
-    </div>
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/02</div>
-      <div class="state-name">ANDHRA PRADESH</div>
-      <div class="state-cities">VIZAG · VIJAYAWADA</div>
-    </div>
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/03</div>
-      <div class="state-name">KARNATAKA</div>
-      <div class="state-cities">BENGALURU</div>
-    </div>
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/04</div>
-      <div class="state-name">TAMIL NADU</div>
-      <div class="state-cities">CHENNAI · COIMBATORE</div>
-    </div>
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/05</div>
-      <div class="state-name">KERALA</div>
-      <div class="state-cities">KOCHI · TRIVANDRUM</div>
-    </div>
-    <div class="state-card">
-      <div class="state-card-corner"></div>
-      <div class="state-tag">/06</div>
-      <div class="state-name">MAHARASHTRA</div>
-      <div class="state-cities">MUMBAI · PUNE</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ PROJECTS GALLERY ═══ -->
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  📸 HOW TO ADD / UPDATE PROJECT PHOTOS                       ║
-  ║  ═══════════════════════════════════════════════════════════ ║
-  ║  Each card below has a data-folder attribute (e.g. "luxury") ║
-  ║  Just upload photos to: /images/{folder-name}/                ║
-  ║                                                                ║
-  ║  Naming: 1.jpg, 2.jpg, 3.jpg ... (up to 10 per folder)        ║
-  ║  Formats supported: .jpg, .jpeg, .png, .webp                  ║
-  ║                                                                ║
-  ║  EXAMPLE STRUCTURE:                                            ║
-  ║    /images/                                                    ║
-  ║      /luxury/        ← Bulgari, watch boutiques                ║
-  ║        1.jpg                                                   ║
-  ║        2.jpg                                                   ║
-  ║      /beauty/        ← Nykaa, beauty retail                    ║
-  ║        1.jpg                                                   ║
-  ║      /fnb/           ← Subway, restaurants                     ║
-  ║      /fashion/       ← Fossil, apparel                         ║
-  ║      /mattress/      ← Sleep Company, D2C                      ║
-  ║      /watches/       ← Tissot, Seiko, Ethos                    ║
-  ║                                                                ║
-  ║  No HTML changes needed — JS auto-detects how many photos     ║
-  ║  exist in each folder and creates a slideshow automatically.   ║
-  ║                                                                ║
-  ║  Recommended photo size: 1200x800px (or any 3:2 ratio)         ║
-  ║  Keep file size under 500KB each for fast loading              ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
-<section class="gallery" id="work">
-  <div class="reveal">
-    <div class="sec-tag">↳ FIELD / 007</div>
-    <h2 class="sec-h2">Recent <span class="italic">work.</span></h2>
-    <p class="sec-sub">Selected fit-outs across categories. Tap any card to see the work — slideshow auto-cycles every 4 seconds.</p>
-  </div>
-
-  <div class="project-grid reveal" id="projectGrid">
-
-    <div class="project-card" data-folder="luxury" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <polygon points="150,40 200,110 150,180 100,110" fill="none" stroke="#FFE800" stroke-width="1"/>
-            <polygon points="150,60 185,110 150,160 115,110" fill="none" stroke="#FF5C00" stroke-width="0.5"/>
-            <circle cx="150" cy="110" r="3" fill="#FFE800"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// LUXURY</div>
-        <div class="project-watermark">LUX</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">LUXURY · JEWELLERY</span>
-        <div class="project-title">Bulgari · Premium Boutiques</div>
-        <div class="project-desc">High-end electrical, accent lighting and finish work for luxury jewellery boutiques.</div>
-      </div>
-    </div>
-
-    <div class="project-card" data-folder="watches" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <rect x="40" y="70" width="50" height="80" fill="none" stroke="#FF5C00" stroke-width="1"/>
-            <rect x="125" y="70" width="50" height="80" fill="none" stroke="#FF5C00" stroke-width="1"/>
-            <rect x="210" y="70" width="50" height="80" fill="none" stroke="#FF5C00" stroke-width="1"/>
-            <circle cx="65" cy="110" r="3" fill="#FFE800"/>
-            <circle cx="150" cy="110" r="3" fill="#FFE800"/>
-            <circle cx="235" cy="110" r="3" fill="#FFE800"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// SHOWCASE</div>
-        <div class="project-watermark">TIME</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">LUXURY WATCHES</span>
-        <div class="project-title">Tissot · Seiko · Ethos</div>
-        <div class="project-desc">Display lighting, showcase illumination, accent wiring for watch boutiques.</div>
-      </div>
-    </div>
-
-    <div class="project-card" data-folder="beauty" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <path d="M 0 110 L 80 110 L 100 90 L 200 90 L 220 130 L 300 130" fill="none" stroke="#FFE800" stroke-width="1" stroke-dasharray="3 3"/>
-            <circle cx="100" cy="90" r="4" fill="#FFE800"/>
-            <circle cx="220" cy="130" r="4" fill="#FFE800"/>
-            <rect x="135" y="70" width="30" height="40" fill="none" stroke="#FF5C00" stroke-width="1"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// RETAIL</div>
-        <div class="project-watermark">NYKAA</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">BEAUTY RETAIL</span>
-        <div class="project-title">Nykaa Stores</div>
-        <div class="project-desc">Track lighting, fire-exit signage, complete electrical for beauty concept stores.</div>
-      </div>
-    </div>
-
-    <div class="project-card" data-folder="fnb" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <line x1="0" y1="70" x2="300" y2="70" stroke="#00FF85" stroke-width="0.5"/>
-            <line x1="0" y1="110" x2="300" y2="110" stroke="#FFE800" stroke-width="0.5"/>
-            <line x1="0" y1="150" x2="300" y2="150" stroke="#FFE800" stroke-width="0.5"/>
-            <circle cx="80" cy="70" r="3" fill="#00FF85"/>
-            <circle cx="180" cy="70" r="3" fill="#00FF85"/>
-            <circle cx="60" cy="110" r="3" fill="#FFE800"/>
-            <circle cx="160" cy="110" r="3" fill="#FFE800"/>
-            <circle cx="260" cy="110" r="3" fill="#FFE800"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// F&B</div>
-        <div class="project-watermark">QSR</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">QUICK-SERVICE F&B</span>
-        <div class="project-title">Subway Outlets</div>
-        <div class="project-desc">Kitchen wiring, HVAC integration, signage circuits for QSR fit-outs.</div>
-      </div>
-    </div>
-
-    <div class="project-card" data-folder="fashion" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <circle cx="150" cy="110" r="60" fill="none" stroke="#FFE800" stroke-width="0.5"/>
-            <circle cx="150" cy="110" r="35" fill="none" stroke="#FF5C00" stroke-width="0.5"/>
-            <circle cx="150" cy="110" r="3" fill="#FFE800"/>
-            <line x1="50" y1="110" x2="90" y2="110" stroke="#FFE800" stroke-width="0.5"/>
-            <line x1="210" y1="110" x2="250" y2="110" stroke="#FFE800" stroke-width="0.5"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// FASHION</div>
-        <div class="project-watermark">RADO</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">FASHION RETAIL</span>
-        <div class="project-title">Rado Showrooms</div>
-        <div class="project-desc">Brand-spec lighting, ceiling finish, end-to-end electrical execution.</div>
-      </div>
-    </div>
-
-    <div class="project-card" data-folder="mattress" data-max="10">
-      <div class="project-viz empty">
-        <div class="project-slides"></div>
-        <div class="project-schematic">
-          <svg viewBox="0 0 300 220" preserveAspectRatio="none">
-            <line x1="0" y1="80" x2="300" y2="80" stroke="#FFE800" stroke-width="0.5" opacity="0.5"/>
-            <line x1="0" y1="140" x2="300" y2="140" stroke="#FFE800" stroke-width="0.5" opacity="0.5"/>
-            <circle cx="60" cy="80" r="4" fill="#FFE800"/>
-            <circle cx="150" cy="80" r="4" fill="#FFE800"/>
-            <circle cx="240" cy="80" r="4" fill="#FFE800"/>
-            <circle cx="100" cy="140" r="4" fill="#00FF85"/>
-            <circle cx="200" cy="140" r="4" fill="#00FF85"/>
-          </svg>
-        </div>
-        <div class="project-overlay">// SHOWROOM</div>
-        <div class="project-watermark">SLEEP</div>
-        <div class="project-dots"></div>
-        <div class="project-photo-count"></div>
-      </div>
-      <div class="project-body">
-        <span class="project-cat">MATTRESS · D2C</span>
-        <div class="project-title">The Sleep Company</div>
-        <div class="project-desc">Full electrical, accent lighting and exterior signage for D2C mattress showrooms.</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ BIG CTA ═══ -->
-<div class="big-cta">
-  <div class="big-cta-content">
-    <div class="big-cta-tag">// 24/7 / SITE-READY</div>
-    <h2>Got a site?<br><span class="italic">Let's wire it.</span></h2>
-    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;color:rgba(0,0,0,0.7);max-width:380px;line-height:1.7">
-      ONE CALL. WE QUOTE, SCHEDULE, EXECUTE. NO MIDDLEMEN. NO BS.
-    </p>
-    <div class="big-cta-buttons">
-      <a href="tel:9000364477" class="cta-call">
-        <span class="cta-call-icon">📞</span>
-        9000364477
-      </a>
-      <a href="mailto:sangamelectricals2022@gmail.com" class="cta-mail">✉ EMAIL US</a>
-    </div>
-  </div>
+<figure class="room" id="room">
+<img src="images/luxury/1.jpg" alt="Technicians at work under a chandelier in a luxury watch boutique" data-i="0" class=on>
+<img src="images/watches/1.jpg" alt="Backlit watch wall with glass counters" data-i="1" loading=lazy>
+<img src="images/beauty/1.jpg" alt="Finished beauty store with lit shelves" data-i="2" loading=lazy>
+<img src="images/fnb/1.jpg" alt="Subway outlet with its sign lit up" data-i="3" loading=lazy>
+<img src="images/fashion/1.jpg" alt="Rado showroom with lit signs and display" data-i="4" loading=lazy>
+<img src="images/mattress/1.jpg" alt="The Sleep Company storefront sign lit at night" data-i="5" loading=lazy>
+<figcaption><a href="#work-luxury" id="cap">Luxury boutiques</a></figcaption>
+</figure>
+<div class="panel">
+<p>Switch on a store we worked on.</p>
+<div class="plate"><ul id="plate">
+<li><button class="rocker" type="button" aria-pressed="true" aria-labelledby="sw0" data-i="0" data-title="Luxury boutiques"><i></i></button><span id="sw0">Luxury</span></li>
+<li><button class="rocker" type="button" aria-pressed="false" aria-labelledby="sw1" data-i="1" data-title="Watch showrooms"><i></i></button><span id="sw1">Watches</span></li>
+<li><button class="rocker" type="button" aria-pressed="false" aria-labelledby="sw2" data-i="2" data-title="Nykaa stores"><i></i></button><span id="sw2">Beauty</span></li>
+<li><button class="rocker" type="button" aria-pressed="false" aria-labelledby="sw3" data-i="3" data-title="Subway outlets"><i></i></button><span id="sw3">Food</span></li>
+<li><button class="rocker" type="button" aria-pressed="false" aria-labelledby="sw4" data-i="4" data-title="Rado showrooms"><i></i></button><span id="sw4">Fashion</span></li>
+<li><button class="rocker" type="button" aria-pressed="false" aria-labelledby="sw5" data-i="5" data-title="The Sleep Company"><i></i></button><span id="sw5">Sleep</span></li>
+</ul></div>
 </div>
+</div></div>
 
-<!-- ═══ RFP / PROJECT BRIEF ═══ -->
-<section class="rfp-section" id="brief">
-  <div class="reveal">
-    <div class="sec-tag">↳ BRIEF / 008</div>
-    <h2 class="sec-h2">Send a <span class="italic">brief.</span></h2>
-    <p class="sec-sub">Faster than emailing a deck. Tell us the site, the brand, the deadline — we'll respond with a BOQ within 48 hours.</p>
-  </div>
+<section class="brands" id="clients"><div class="wrap">
+<p>Brands we have worked for</p>
+<ul><li>Bulgari</li><li>Nykaa</li><li>Rado</li><li>Ethos</li><li>Subway</li><li>Tissot</li><li>The Sleep Company</li><li>Seiko</li></ul>
+</div></section>
 
-  <div class="rfp-wrap reveal">
-    <div class="rfp-aside">
-      <h3>Why send a <span class="italic">brief?</span></h3>
-      <p>RFPs and procurement teams — this is the fastest path to a quotation. Everything lands in our inbox, structured, ready to action.</p>
-      <ul>
-        <li>Same-day acknowledgement</li>
-        <li>BOQ delivered in 48 hours</li>
-        <li>Brand-approved materials</li>
-        <li>Single PM, end-to-end</li>
-        <li>Multi-state rollout capability</li>
-      </ul>
-    </div>
+<section class="light" id="services"><div class="wrap">
+<h2>Nine trades, one contractor</h2>
+<p class="lead">Everything a shop or office fit-out needs, handled in-house. One project manager answers for all of it.</p>
+<div class="board">
+<div class="phase" style="--c:var(--r)"><h3>Electrical</h3><ul>
+<li><b>New construction wiring</b><span>From bare site to first switch-on</span></li>
+<li><b>Residential and commercial wiring</b><span>Outlets, switches and lighting</span></li>
+<li><b>CCTV and networking</b><span>Security and low-voltage cabling</span></li></ul></div>
+<div class="phase" style="--c:var(--y)"><h3>Air, water and safety</h3><ul>
+<li><b>HVAC installation</b><span>Cooling and airflow</span></li>
+<li><b>Firefighting systems</b><span>Safety and compliance</span></li>
+<li><b>Plumbing</b><span>Water supply and drainage</span></li></ul></div>
+<div class="phase" style="--c:var(--b)"><h3>Build and finish</h3><ul>
+<li><b>Civil work</b><span>Structure and masonry</span></li>
+<li><b>False ceiling and POP</b><span>Interior finishing</span></li>
+<li><b>Glass fixing</b><span>Shopfronts and displays</span></li></ul></div>
+</div>
+</div></section>
 
-    <form class="rfp-form" id="briefForm" onsubmit="sendBrief(event)">
-      <div class="rfp-row">
-        <div class="rfp-field">
-          <label>// NAME</label>
-          <input type="text" id="bName" placeholder="Your name" required />
-        </div>
-        <div class="rfp-field">
-          <label>// COMPANY</label>
-          <input type="text" id="bCompany" placeholder="Brand / Company" />
-        </div>
-      </div>
-
-      <div class="rfp-row">
-        <div class="rfp-field">
-          <label>// PHONE</label>
-          <input type="tel" id="bPhone" placeholder="+91 ..." required />
-        </div>
-        <div class="rfp-field">
-          <label>// CITY</label>
-          <input type="text" id="bCity" placeholder="Hyderabad, Mumbai..." />
-        </div>
-      </div>
-
-      <div class="rfp-field">
-        <label>// PROJECT TYPE</label>
-        <select id="bType">
-          <option value="Retail fit-out">Retail fit-out</option>
-          <option value="F&B / Restaurant">F&B / Restaurant</option>
-          <option value="Showroom / Boutique">Showroom / Boutique</option>
-          <option value="Office / Commercial">Office / Commercial</option>
-          <option value="Residential">Residential</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
-
-      <div class="rfp-field">
-        <label>// DEADLINE</label>
-        <input type="text" id="bDeadline" placeholder="Store opening date or target" />
-      </div>
-
-      <div class="rfp-field">
-        <label>// SCOPE / NOTES</label>
-        <textarea id="bScope" placeholder="Site size, scope (wiring / HVAC / firefighting / fit-out), any drawings ready..."></textarea>
-      </div>
-
-      <button type="submit" class="rfp-submit">▸ SEND BRIEF →</button>
-    </form>
-  </div>
+<section class="work light" id="work"><div class="wrap">
+<h2>Photos from our sites</h2>
+<p class="lead">Finished stores and work in progress. Tap a photo to see it full size.</p>
+</div>
+<!-- PHOTOS: upload 6.jpg, 7.jpg ... into images/<folder>/ and they appear by themselves.
+     1.jpg in each folder is also the photo behind its switch at the top. -->
+<article class="job" id="work-luxury">
+<header><h3>Luxury boutiques</h3><p>Chandeliers, accent lighting and finish work for premium boutiques.</p></header>
+<div class="strip" data-folder="luxury" data-count="5" tabindex="0" role="group" aria-label="Luxury boutiques photos">
+<button type="button" class="ph"><img src="images/luxury/1.jpg" width="1280" height="960" alt="Technicians at work under a chandelier in a luxury watch boutique" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/luxury/2.jpg" width="719" height="1280" alt="Boutique entrance with lit fluted panels" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/luxury/3.jpg" width="963" height="1280" alt="Lit storefront window displays at night" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/luxury/4.jpg" width="720" height="1280" alt="Technician on scaffolding fixing a storefront sign at night" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/luxury/5.jpg" width="1280" height="1280" alt="Watch counter with lit display frame" loading="lazy"></button>
+</div>
+</article>
+<article class="job" id="work-watches">
+<header><h3>Watch showrooms</h3><p>Display lighting, lit showcases and accent wiring.</p></header>
+<div class="strip" data-folder="watches" data-count="4" tabindex="0" role="group" aria-label="Watch showrooms photos">
+<button type="button" class="ph"><img src="images/watches/1.jpg" width="1280" height="720" alt="Backlit watch wall with glass counters" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/watches/2.jpg" width="900" height="1600" alt="Watch counter with lit screen and lamps" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/watches/3.jpg" width="720" height="1280" alt="Lit wall showcase in dark wood" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/watches/4.jpg" width="720" height="1280" alt="Wall showcase with watch displays" loading="lazy"></button>
+</div>
+</article>
+<article class="job" id="work-beauty">
+<header><h3>Nykaa stores</h3><p>Track lighting, fire-exit signs and the complete electrical work.</p></header>
+<div class="strip" data-folder="beauty" data-count="4" tabindex="0" role="group" aria-label="Nykaa stores photos">
+<button type="button" class="ph"><img src="images/beauty/1.jpg" width="1280" height="960" alt="Finished beauty store with lit shelves" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/beauty/2.jpg" width="1280" height="720" alt="Track lights and fire-exit sign on a store ceiling" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/beauty/3.jpg" width="1200" height="1600" alt="Beauty shelves being fitted out" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/beauty/4.jpg" width="1599" height="899" alt="Technician wiring a shelf unit" loading="lazy"></button>
+</div>
+</article>
+<article class="job" id="work-fnb">
+<header><h3>Subway outlets</h3><p>Kitchen wiring, HVAC integration and signage circuits.</p></header>
+<div class="strip" data-folder="fnb" data-count="5" tabindex="0" role="group" aria-label="Subway outlets photos">
+<button type="button" class="ph"><img src="images/fnb/1.jpg" width="1280" height="720" alt="Subway outlet with its sign lit up" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fnb/2.jpg" width="1280" height="720" alt="Counter lighting under a tiled Subway front" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fnb/3.jpg" width="1280" height="720" alt="Menu screens being switched on" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fnb/4.jpg" width="1280" height="720" alt="Crew fitting the menu panel" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fnb/5.jpg" width="1280" height="720" alt="Crew working on the ceiling above the counter" loading="lazy"></button>
+</div>
+</article>
+<article class="job" id="work-fashion">
+<header><h3>Rado showrooms</h3><p>Lighting to brand spec, ceiling finish and end-to-end electrical work.</p></header>
+<div class="strip" data-folder="fashion" data-count="4" tabindex="0" role="group" aria-label="Rado showrooms photos">
+<button type="button" class="ph"><img src="images/fashion/1.jpg" width="1599" height="899" alt="Rado showroom with lit signs and display" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fashion/2.jpg" width="1600" height="1200" alt="Mirrored ceiling with recessed lights" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fashion/3.jpg" width="1600" height="1200" alt="Showroom floor with lit wall displays" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/fashion/4.jpg" width="1130" height="720" alt="Rado window display" loading="lazy"></button>
+</div>
+</article>
+<article class="job" id="work-mattress">
+<header><h3>The Sleep Company</h3><p>Full electrical work, accent lighting and exterior signage.</p></header>
+<div class="strip" data-folder="mattress" data-count="5" tabindex="0" role="group" aria-label="The Sleep Company photos">
+<button type="button" class="ph"><img src="images/mattress/1.jpg" width="1600" height="900" alt="The Sleep Company storefront sign lit at night" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/mattress/2.jpg" width="1600" height="1200" alt="Track lights over the mattress display" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/mattress/3.jpg" width="1599" height="899" alt="Reception desk and screen" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/mattress/4.jpg" width="899" height="1599" alt="Lit demo counter" loading="lazy"></button>
+<button type="button" class="ph"><img src="images/mattress/5.jpg" width="899" height="1599" alt="Scaffolding for the exterior sign" loading="lazy"></button>
+</div>
+</article>
 </section>
 
-<!-- ═══ CONTACT ═══ -->
-<section class="contact" id="contact">
-  <div class="reveal">
-    <div class="sec-tag">↳ CONNECT / 009</div>
-    <h2 class="sec-h2">Talk to <span class="italic">us.</span></h2>
-    <p class="sec-sub">Phone is fastest. Email for RFPs and BOQs. We respond same day.</p>
-  </div>
+<section class="light" id="method"><div class="wrap">
+<h2>From first visit to handover</h2>
+<ol class="steps">
+<li><h3>Site survey</h3><p>We walk the site and study the drawings before we quote, so there are no surprises later.</p></li>
+<li><h3>BOQ and schedule</h3><p>An itemised quotation with brand-approved materials, and a schedule worked back from your opening date.</p></li>
+<li><h3>Work on site</h3><p>A trained crew and daily progress reports, with every trade under one project manager.</p></li>
+<li><h3>Handover and support</h3><p>Testing, sign-off and documents. We still pick up the phone months later.</p></li>
+</ol>
+</div></section>
 
-  <div class="contact-grid reveal">
-    <a class="contact-cell" href="tel:9000364477">
-      <div>
-        <div class="contact-cell-label">// DIRECT LINE</div>
-        <div class="contact-val">9000364477</div>
-      </div>
-      <div class="contact-cell-arrow">↗</div>
-    </a>
-    <a class="contact-cell" href="mailto:sangamelectricals2022@gmail.com">
-      <div>
-        <div class="contact-cell-label">// EMAIL</div>
-        <div class="contact-val">sangamelectricals2022@gmail.com</div>
-      </div>
-      <div class="contact-cell-arrow">↗</div>
-    </a>
-    <div class="contact-cell" style="cursor:default">
-      <div>
-        <div class="contact-cell-label">// SERVICE AREA</div>
-        <div class="contact-val">TG · AP · MH · KA</div>
-      </div>
-      <div class="contact-cell-arrow">●</div>
-    </div>
-  </div>
-</section>
+<section class="places light" id="coverage"><div class="wrap">
+<div><h2>Six states, one phone number</h2><p class="lead">Regional crews across South India and Maharashtra, with a single point of contact.</p></div>
+<dl>
+<div><dt>Telangana</dt><dd>Hyderabad (head office)</dd></div>
+<div><dt>Andhra Pradesh</dt><dd>Vizag, Vijayawada</dd></div>
+<div><dt>Karnataka</dt><dd>Bengaluru</dd></div>
+<div><dt>Tamil Nadu</dt><dd>Chennai, Coimbatore</dd></div>
+<div><dt>Kerala</dt><dd>Kochi, Trivandrum</dd></div>
+<div><dt>Maharashtra</dt><dd>Mumbai, Pune</dd></div>
+</dl>
+</div></section>
 
-<!-- ═══ FOOTER ═══ -->
-<footer>
-  <div class="foot-top">
-    <div>
-      <div class="foot-brand">
-        <div class="foot-brand-bolt"></div>
-        <div class="foot-brand-text">SANGAM ELECTRICALS</div>
-      </div>
-      <p class="foot-tag">
-        ELECTRICAL CONTRACTORS · EST. 2014<br>
-        ENGINEERED FOR THE BRANDS<br>
-        THAT BUILD INDIA'S RETAIL.
-      </p>
-    </div>
-    <div>
-      <div class="foot-tag" style="margin-bottom:12px;color:var(--volt)">// QUICK_LINKS</div>
-      <p class="foot-tag">
-        <a href="#about" style="color:inherit;text-decoration:none;display:block;padding:3px 0">→ MANIFESTO</a>
-        <a href="#services" style="color:inherit;text-decoration:none;display:block;padding:3px 0">→ CAPABILITIES</a>
-        <a href="#clients" style="color:inherit;text-decoration:none;display:block;padding:3px 0">→ CLIENTS</a>
-        <a href="#work" style="color:inherit;text-decoration:none;display:block;padding:3px 0">→ RECENT WORK</a>
-        <a href="#contact" style="color:inherit;text-decoration:none;display:block;padding:3px 0">→ CONTACT</a>
-      </p>
-    </div>
-  </div>
-  <div class="foot-bottom">
-    <span>© 2025 · ALL RIGHTS RESERVED</span>
-    <span>WIRED WITH <span class="heart">⚡</span> IN HYDERABAD</span>
-  </div>
-</footer>
+<section class="brief" id="brief"><div class="wrap">
+<div>
+<h2>Opening a store? Tell us the date.</h2>
+<p class="lead">Send the basics and we reply the same day. Your BOQ follows within 48 hours.</p>
+<div class="direct"><a class="big" href="tel:+919000364477">9000364477</a><a href="mailto:sangamelectricals2022@gmail.com">sangamelectricals2022@gmail.com</a></div>
+</div>
+<form id="form">
+<label>Your name<input id="fName" name="name" autocomplete="name" required></label>
+<label>Phone<input id="fPhone" name="tel" type="tel" autocomplete="tel" required></label>
+<label>Brand or company <small>(optional)</small><input id="fCompany" name="organization" autocomplete="organization"></label>
+<label>City <small>(optional)</small><input id="fCity" name="city" autocomplete="address-level2"></label>
+<label>Type of project<select id="fType" name="type"><option>Showroom or boutique</option><option>Retail store</option><option>Restaurant or food outlet</option><option>Office or commercial</option><option>Home</option><option>Other</option></select></label>
+<label>Opening date <small>(optional)</small><input id="fDate" name="date" placeholder="For example, mid March"></label>
+<label class="full">What do you need? <small>(optional)</small><textarea id="fNotes" name="notes" placeholder="Site size, wiring, HVAC, firefighting, ceiling, and whether drawings are ready"></textarea></label>
+<div class="send full"><button class="btn main" value="wa">Send on WhatsApp</button><button class="btn line" value="mail">Send by email</button></div>
+</form>
+</div></section>
+</main>
 
-<!-- ═══ WHATSAPP FLOAT ═══ -->
-<a class="wa-float" href="https://wa.me/919000364477?text=Hi%20Sangam%2C%20I%27d%20like%20to%20discuss%20an%20electrical%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 32 32" width="30" height="30" fill="white">
-    <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.367.696 4.566 1.887 6.418L4 29l7.793-1.844A11.94 11.94 0 0 0 16.001 27C22.628 27 28 21.627 28 15S22.628 3 16.001 3zm0 21.6c-1.81 0-3.582-.49-5.125-1.418l-.367-.22-4.617 1.094 1.117-4.484-.238-.379A9.6 9.6 0 1 1 16.001 24.6zm5.55-7.18c-.305-.152-1.797-.887-2.074-.988-.277-.102-.48-.152-.683.152-.203.305-.785.988-.961 1.191-.176.203-.355.227-.66.075-.305-.152-1.285-.473-2.45-1.508-.906-.808-1.519-1.804-1.695-2.109-.176-.305-.018-.469.133-.621.137-.137.305-.355.457-.532.152-.176.203-.305.305-.508.102-.203.05-.379-.025-.531-.075-.152-.683-1.648-.937-2.258-.247-.594-.5-.512-.683-.523-.176-.008-.379-.01-.582-.01-.203 0-.531.075-.81.379-.277.305-1.062 1.04-1.062 2.531s1.086 2.938 1.238 3.137c.152.203 2.137 3.262 5.176 4.574.723.313 1.286.5 1.726.64.725.231 1.385.198 1.906.12.582-.086 1.797-.734 2.05-1.445.254-.711.254-1.32.179-1.445-.075-.125-.277-.203-.582-.355z"/>
-  </svg>
-</a>
+<footer><div class="wrap"><span>Sangam Electricals, Hyderabad</span><span>&copy; 2014 to <span id="yr">2026</span></span></div></footer>
+
+<nav class="dock" aria-label="Contact"><a href="tel:+919000364477">Call</a><a href="https://wa.me/919000364477?text=Hi%20Sangam%2C%20I%27d%20like%20to%20discuss%20a%20project.">WhatsApp</a></nav>
+
+<dialog id="view" aria-label="Photo"><img alt=""><button class="btn" type="button">Close</button></dialog>
 
 <script>
-// ═══════════════════════════════════════════
-// AUTO PHOTO LOADER
-// Detects how many photos exist in each /images/{folder}/ folder
-// and builds a slideshow automatically. No HTML edits needed —
-// just upload 1.jpg, 2.jpg, 3.jpg etc. and refresh.
-// Supports: .jpg, .jpeg, .png, .webp
-// ═══════════════════════════════════════════
-const PHOTO_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp'];
-const SLIDESHOW_INTERVAL = 4000; // 4 seconds per slide
+{
+const $=i=>document.getElementById(i);
+$('yr').textContent=new Date().getFullYear();
 
-function tryLoadImage(src) {
-  return new Promise((resolve) => {
-    const img = new Image();
-    img.onload = () => resolve(src);
-    img.onerror = () => resolve(null);
-    img.src = src;
-  });
+/* switches: one store lit at a time; pressing a lit switch turns the lights off */
+const room=$('room'),cap=$('cap'),sw=[...document.querySelectorAll('.rocker')],pics=[...room.querySelectorAll('img')];
+const folders=[...document.querySelectorAll('.strip')].map(s=>s.dataset.folder);
+function press(i){
+  const off=sw[i].getAttribute('aria-pressed')==='true';
+  sw.forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i&&!off)));
+  room.classList.toggle('off',off);
+  pics.forEach((p,k)=>{p.classList.toggle('on',k===i);p.classList.remove('flick')});
+  if(!off){void pics[i].offsetWidth;pics[i].classList.add('flick')}
+  cap.textContent=sw[i].dataset.title;cap.href='#work-'+folders[i];
 }
+sw.forEach((b,i)=>b.addEventListener('click',()=>press(i)));
 
-async function findPhotosInFolder(folder, maxCount) {
-  const found = [];
-  for (let i = 1; i <= maxCount; i++) {
-    // Try each extension for this number
-    let foundForThisNum = null;
-    for (const ext of PHOTO_EXTENSIONS) {
-      const src = `images/${folder}/${i}.${ext}`;
-      const result = await tryLoadImage(src);
-      if (result) {
-        foundForThisNum = result;
-        break;
-      }
-    }
-    if (foundForThisNum) {
-      found.push(foundForThisNum);
-    } else {
-      // Stop scanning once a number is missing (no gaps allowed)
-      break;
-    }
-  }
-  return found;
-}
-
-function buildSlideshow(card, photos) {
-  const viz = card.querySelector('.project-viz');
-  const slidesContainer = card.querySelector('.project-slides');
-  const dotsContainer = card.querySelector('.project-dots');
-  const countLabel = card.querySelector('.project-photo-count');
-
-  if (!photos.length) return; // No photos, keep schematic-only look
-
-  viz.classList.remove('empty');
-  viz.classList.add('has-photo');
-
-  // Build slides
-  photos.forEach((src, idx) => {
-    const slide = document.createElement('div');
-    slide.className = 'project-slide' + (idx === 0 ? ' active' : '');
-    slide.style.backgroundImage = `url('${src}')`;
-    slidesContainer.appendChild(slide);
-
-    const dot = document.createElement('div');
-    dot.className = 'dot' + (idx === 0 ? ' active' : '');
-    dotsContainer.appendChild(dot);
-  });
-
-  // Photo count badge
-  if (photos.length > 1) {
-    countLabel.textContent = `${photos.length} PHOTOS`;
-  } else {
-    countLabel.style.display = 'none';
-  }
-
-  // Auto-cycle slideshow if more than 1 photo
-  if (photos.length > 1) {
-    let current = 0;
-    const slides = slidesContainer.querySelectorAll('.project-slide');
-    const dots = dotsContainer.querySelectorAll('.dot');
-
-    setInterval(() => {
-      slides[current].classList.remove('active');
-      dots[current].classList.remove('active');
-      current = (current + 1) % slides.length;
-      slides[current].classList.add('active');
-      dots[current].classList.add('active');
-    }, SLIDESHOW_INTERVAL);
+/* photos: pick up anything uploaded after the ones already on the page */
+const EXT=['jpg','JPG','jpeg','png','webp'];
+const load=src=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.onerror=()=>r(null);m.src=src});
+async function more(strip){
+  for(let n=+strip.dataset.count+1;n<=20;n++){
+    let m=null;
+    for(const e of EXT){m=await load(`images/${strip.dataset.folder}/${n}.${e}`);if(m)break}
+    if(!m)return;
+    m.width=m.naturalWidth;m.height=m.naturalHeight;m.alt=strip.getAttribute('aria-label').replace(/ photos$/,'')+', photo '+n;
+    const b=document.createElement('button');b.type='button';b.className='ph';b.append(m);strip.append(b);
   }
 }
+const near=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){near.unobserve(e.target);more(e.target)}}),{rootMargin:'300px'});
+const view=$('view');
+document.querySelectorAll('.strip').forEach(s=>{
+  near.observe(s);
+  s.querySelectorAll('img').forEach(m=>m.addEventListener('error',()=>m.parentNode.remove()));
+  s.addEventListener('click',e=>{const m=e.target.closest('.ph')?.querySelector('img');if(!m)return;const v=view.querySelector('img');v.src=m.src;v.alt=m.alt;view.showModal()});
+});
+view.addEventListener('click',()=>view.close());
 
-// Initialize all project cards
-async function initProjectGallery() {
-  const cards = document.querySelectorAll('.project-card[data-folder]');
-  for (const card of cards) {
-    const folder = card.getAttribute('data-folder');
-    const maxCount = parseInt(card.getAttribute('data-max') || '10', 10);
-    const photos = await findPhotosInFolder(folder, maxCount);
-    buildSlideshow(card, photos);
-  }
-}
-
-// Kick it off after page loads
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initProjectGallery);
-} else {
-  initProjectGallery();
-}
-
-// Scroll reveal
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
-}, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-// Spotlight follow (desktop only — saves battery on mobile)
-if (window.matchMedia('(hover: hover)').matches) {
-  const hero = document.querySelector('.hero');
-  const spot = document.getElementById('spotlight');
-  if (hero && spot) {
-    hero.addEventListener('mousemove', (e) => {
-      const r = hero.getBoundingClientRect();
-      spot.style.left = (e.clientX - r.left) + 'px';
-      spot.style.top = (e.clientY - r.top) + 'px';
-      spot.style.opacity = '1';
-    });
-    hero.addEventListener('mouseleave', () => { spot.style.opacity = '0'; });
-  }
-}
-
-// Hide scroll cue after scrolling
-window.addEventListener('scroll', () => {
-  const cue = document.querySelector('.scroll-cue');
-  if (cue) {
-    cue.style.opacity = window.scrollY > 100 ? '0' : '0.5';
-    cue.style.transition = 'opacity 0.4s';
-  }
-}, { passive: true });
-
-// Project brief — compile into a mailto so it works without a backend
-function sendBrief(e) {
+/* quote form: opens WhatsApp or the mail app with the details filled in */
+$('form').addEventListener('submit',e=>{
   e.preventDefault();
-  const name = document.getElementById('bName').value.trim();
-  const company = document.getElementById('bCompany').value.trim();
-  const phone = document.getElementById('bPhone').value.trim();
-  const city = document.getElementById('bCity').value.trim();
-  const type = document.getElementById('bType').value;
-  const deadline = document.getElementById('bDeadline').value.trim();
-  const scope = document.getElementById('bScope').value.trim();
-
-  const subject = `Project Brief — ${company || name} — ${type}`;
-  const body =
-    `NAME: ${name}\n` +
-    `COMPANY: ${company}\n` +
-    `PHONE: ${phone}\n` +
-    `CITY: ${city}\n` +
-    `PROJECT TYPE: ${type}\n` +
-    `DEADLINE: ${deadline}\n\n` +
-    `SCOPE / NOTES:\n${scope}\n\n` +
-    `— Sent via gosangam.net`;
-
-  const mailto = `mailto:sangamelectricals2022@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  window.location.href = mailto;
+  const v=i=>$(i).value.trim();
+  const text=[['Name',v('fName')],['Phone',v('fPhone')],['Company',v('fCompany')],['City',v('fCity')],['Project',v('fType')],['Opening date',v('fDate')],['Details',v('fNotes')]].filter(r=>r[1]).map(r=>r.join(': ')).join('\n');
+  const mail=e.submitter?.value==='mail';
+  location.href=mail?'mailto:sangamelectricals2022@gmail.com?subject='+encodeURIComponent('Project enquiry from '+(v('fCompany')||v('fName')))+'&body='+encodeURIComponent(text)
+    :'https://wa.me/919000364477?text='+encodeURIComponent('Hi Sangam, I have a project to discuss.\n\n'+text);
+});
 }
 </script>
 </body>
